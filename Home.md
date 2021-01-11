@@ -1,0 +1,1 @@
+Vítej na Wikipedii pluginu Mansave!
